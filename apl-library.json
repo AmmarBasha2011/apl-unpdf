@@ -1,20 +1,20 @@
 {
-  "name": "unpdf",
-  "package": "unPDF",
-  "version": "1.0.0",
-  "title": "مكتبة unpdf — مكتبة unpdf للغة APL للغة APL",
-  "description": "مكتبة unpdf للغة APL. كلمات عربية للغة APL تلف حزمة unpdf.",
-  "entry": "unpdf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unPDF"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unpdf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unpdf"
+ "name": "unpdf",
+ "package": "unPDF",
+ "version": "1.0.0",
+ "title": "مكتبة unpdf للغة APL",
+ "description": "مكتبة unpdf للغة APL. كلمات عربية للغة APL تلف حزمة unpdf.",
+ "entry": "unpdf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unPDF"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unpdf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unpdf"
 }
