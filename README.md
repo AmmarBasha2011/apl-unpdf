@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة unpdf للغة APL
 
 مكتبة unpdf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unpdf`.
